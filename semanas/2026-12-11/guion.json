@@ -1,0 +1,736 @@
+{
+ "semana": "2026-12-11",
+ "reels": [
+  {
+   "id": "r01",
+   "fecha": "2026-12-11T21:04",
+   "palabra": "MESA",
+   "texto": "Si tuviera un restaurante, no contestaría ni un WhatsApp… y aun así no perdería reservas 🍽️\n\n1️⃣ Un agente responde al momento, también a las 23:47.\n2️⃣ La reserva se apunta sola en tu agenda.\n3️⃣ El día antes le recuerda al cliente que va.\n\nCocinar sabes. Lo difícil es contestar mientras cocinas.\n\n¿Tienes restaurante? Comenta MESA y te enseño cómo quedaría el tuyo 👇",
+   "hashtags": "#restaurante #hosteleria #reservas #whatsappbusiness #inteligenciaartificial #asturias",
+   "portada": {
+    "eyebrow": "RESTAURANTES",
+    "titulo": "Si tuviera un *restaurante*…",
+    "icono": "chat"
+   },
+   "escenas": [
+    {
+     "tipo": "persona",
+     "set": "cocina",
+     "persona": "chef",
+     "cara": "stress",
+     "notas": [
+      "¿Mesa para 4 el sábado?",
+      "¿Abrís el lunes?",
+      "¿Tenéis sin gluten?",
+      "¿A qué hora cerráis?"
+     ],
+     "insignia": 27,
+     "voz": "Si tuviera un restaurante, no contestaría ni un WhatsApp...",
+     "cap": "Si tuviera un *restaurante*, no contestaría ni un WhatsApp..."
+    },
+    {
+     "tipo": "movil",
+     "dia": "sábado, 12 de diciembre",
+     "hora": "23:47",
+     "avisos": [
+      {
+       "app": "Agenda",
+       "titulo": "Nueva reserva",
+       "texto": "Mesa para 4 · sáb 21:30",
+       "icono": "cal"
+      }
+     ],
+     "voz": "y aun así, no perdería ni una reserva.",
+     "cap": "...y aun así no perdería ni una *reserva*."
+    },
+    {
+     "tipo": "chat",
+     "paso": 1,
+     "nombre": "Restaurante",
+     "sub": "responde al momento",
+     "mensajes": [
+      {
+       "de": "cliente",
+       "texto": "Hola! ¿Tenéis mesa el sábado para 4?"
+      },
+      {
+       "de": "negocio",
+       "texto": "¡Hola! El sábado a las 21:30 nos queda una. ¿A nombre de quién la apunto?"
+      },
+      {
+       "de": "cliente",
+       "texto": "Andrea"
+      }
+     ],
+     "voz": "Primero: un agente contesta al segundo, a cualquier hora.",
+     "cap": "Un agente contesta al *segundo*, a cualquier hora."
+    },
+    {
+     "tipo": "agenda",
+     "paso": 2,
+     "titulo": "Sábado 12",
+     "filas": [
+      {
+       "hora": "20:30",
+       "texto": "Mesa 2 · Lucía"
+      },
+      {
+       "hora": "21:00",
+       "texto": "Mesa 6 · Javier"
+      },
+      {
+       "hora": "21:30",
+       "texto": "Mesa 4 · Andrea",
+       "nueva": true
+      },
+      {
+       "hora": "22:00",
+       "texto": "Mesa 3 · Pablo"
+      }
+     ],
+     "voz": "Segundo: la reserva se apunta sola en tu agenda.",
+     "cap": "La reserva se apunta *sola* en tu agenda."
+    },
+    {
+     "tipo": "movil",
+     "paso": 3,
+     "dia": "viernes, 11 de diciembre",
+     "hora": "19:00",
+     "avisos": [
+      {
+       "app": "Restaurante",
+       "titulo": "¡Te esperamos mañana!",
+       "texto": "21:30 · ¿Confirmas?"
+      },
+      {
+       "app": "Restaurante",
+       "titulo": "Reserva confirmada",
+       "texto": "Andrea: Sí, allí estaremos",
+       "icono": "check"
+      }
+     ],
+     "voz": "Y tercero: el día antes, le recuerda al cliente que va.",
+     "cap": "Y el día antes le *recuerda* que va."
+    },
+    {
+     "tipo": "persona",
+     "set": "cocina",
+     "persona": "chef",
+     "cara": "happy",
+     "saluda": true,
+     "pie": {
+      "icono": "check",
+      "texto": "27 mensajes respondidos"
+     },
+     "voz": "Cocinar sabes. Lo difícil es contestar mientras cocinas.",
+     "cap": "Cocinar sabes. Lo difícil es *contestar* mientras cocinas."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "MESA",
+     "respuesta": "¡Hola! Te enseño cómo quedaría\nel agente de reservas en tu\nrestaurante.",
+     "voz": "¿Tienes restaurante? Comenta MESA, y te enseño cómo quedaría el tuyo.",
+     "cap": "¿Tienes restaurante? Comenta *MESA* y te enseño cómo quedaría el tuyo."
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "fecha": "2026-12-12T13:04",
+   "palabra": "ESCRITO",
+   "texto": "Si tuviera un despacho, no pasaría los viernes redactando escritos ⚖️\n\n1️⃣ Subes la demanda que te ha llegado.\n2️⃣ El asistente prepara el borrador de contestación.\n3️⃣ Tú lo revisas, lo firmas y lo presentas.\n\nRedactar sabe cualquiera. Lo difícil es que te quede tiempo.\n\n¿Eres abogado? Comenta ESCRITO y te dejo probarlo 3 días gratis 👇",
+   "hashtags": "#abogados #despacho #derecho #legaltech #inteligenciaartificial",
+   "portada": {
+    "eyebrow": "ABOGADOS",
+    "titulo": "Si tuviera un *despacho*…",
+    "icono": "shield"
+   },
+   "escenas": [
+    {
+     "tipo": "persona",
+     "set": "oficina",
+     "persona": "abogado",
+     "cara": "stress",
+     "contador": {
+      "etiqueta": "Viernes",
+      "valor": "19:40"
+     },
+     "voz": "Si tuviera un despacho, no pasaría los viernes redactando escritos...",
+     "cap": "Si tuviera un *despacho*, no pasaría los viernes redactando escritos..."
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Esta semana",
+     "items": [
+      "Contestación a la demanda",
+      "Recurso de suplicación",
+      "Llamar a la clienta"
+     ],
+     "voz": "y aun así, llegaría a todo.",
+     "cap": "...y aun así llegaría a *todo*."
+    },
+    {
+     "tipo": "subir",
+     "paso": 1,
+     "titulo": "Asistente jurídico",
+     "archivo": "demanda_social_4.pdf",
+     "sub": "38 páginas",
+     "voz": "Primero: subes la demanda que te ha llegado.",
+     "cap": "Subes la *demanda* que te ha llegado."
+    },
+    {
+     "tipo": "documento",
+     "paso": 2,
+     "nombre": "Contestación a la demanda",
+     "listo": "Borrador de contestación listo ✓",
+     "voz": "Segundo: el asistente prepara el borrador de contestación.",
+     "cap": "El asistente prepara el *borrador* de contestación."
+    },
+    {
+     "tipo": "documento",
+     "paso": 3,
+     "nombre": "Contestación a la demanda",
+     "sello": true,
+     "firma": true,
+     "voz": "Y tercero: tú lo revisas, lo firmas y lo presentas.",
+     "cap": "Tú lo *revisas*, lo firmas y lo presentas."
+    },
+    {
+     "tipo": "persona",
+     "set": "oficina",
+     "persona": "abogado",
+     "cara": "happy",
+     "saluda": true,
+     "contador": {
+      "etiqueta": "Viernes",
+      "valor": "15:00",
+      "color": "verde"
+     },
+     "voz": "Redactar sabe cualquiera. Lo difícil es que te quede tiempo.",
+     "cap": "Redactar sabe cualquiera. Lo difícil es que te quede *tiempo*."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "ESCRITO",
+     "respuesta": "¡Hola! Te paso el acceso para\nprobar el asistente jurídico\n3 días gratis.",
+     "boton": "Probar 3 días gratis",
+     "voz": "¿Eres abogado? Comenta ESCRITO, y te dejo probarlo tres días gratis.",
+     "cap": "¿Eres abogado? Comenta *ESCRITO* y te dejo probarlo 3 días gratis."
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "fecha": "2026-12-12T21:04",
+   "palabra": "AGENDA",
+   "texto": "Si tuviera una clínica de fisio, no llamaría a nadie para recordar citas… y aun así tendría la agenda llena 📅\n\n1️⃣ Cada paciente queda en un CRM sencillo.\n2️⃣ A las 6 semanas le llega un mensaje solo.\n3️⃣ Elige hora y se apunta sola.\n\nTratar sabes. Lo difícil es que vuelvan.\n\n¿Tienes clínica? Comenta AGENDA y te enseño cómo quedaría la tuya 👇",
+   "hashtags": "#fisioterapia #clinica #citas #crm #inteligenciaartificial #asturias",
+   "portada": {
+    "eyebrow": "CLÍNICAS",
+    "titulo": "Si tuviera una *clínica*…",
+    "icono": "cal"
+   },
+   "escenas": [
+    {
+     "tipo": "persona",
+     "set": "clinica",
+     "persona": "fisio",
+     "cara": "stress",
+     "contador": {
+      "etiqueta": "Llamadas",
+      "valor": "14"
+     },
+     "voz": "Si tuviera una clínica de fisio, no llamaría a nadie para recordar citas...",
+     "cap": "Si tuviera una clínica de *fisio*, no llamaría a nadie para recordar citas..."
+    },
+    {
+     "tipo": "semana",
+     "titulo": "Agenda · semana",
+     "voz": "y aun así, tendría la agenda llena.",
+     "cap": "...y aun así tendría la agenda *llena*."
+    },
+    {
+     "tipo": "lista",
+     "paso": 1,
+     "titulo": "Pacientes",
+     "filas": [
+      {
+       "nombre": "Marta G.",
+       "sub": "Última visita hace 6 semanas",
+       "etiqueta": "Revisión",
+       "alerta": true
+      },
+      {
+       "nombre": "Luis P.",
+       "sub": "Última visita hace 1 semana",
+       "etiqueta": "Al día"
+      },
+      {
+       "nombre": "Sara M.",
+       "sub": "Última visita hace 2 meses",
+       "etiqueta": "Revisión",
+       "alerta": true
+      },
+      {
+       "nombre": "Iván R.",
+       "sub": "Última visita hace 3 días",
+       "etiqueta": "Al día"
+      }
+     ],
+     "voz": "Primero: cada paciente queda en un CRM sencillo.",
+     "cap": "Cada paciente queda en un *CRM* sencillo."
+    },
+    {
+     "tipo": "movil",
+     "paso": 2,
+     "dia": "martes, 15 de diciembre",
+     "hora": "10:12",
+     "avisos": [
+      {
+       "app": "Clínica Fisio",
+       "titulo": "¿Qué tal la espalda?",
+       "texto": "¿Te reservo revisión?"
+      }
+     ],
+     "voz": "Segundo: a las seis semanas, le llega un mensaje solo.",
+     "cap": "A las 6 semanas le llega un *mensaje* solo."
+    },
+    {
+     "tipo": "chat",
+     "paso": 3,
+     "nombre": "Clínica Fisio",
+     "sub": "asistente de citas",
+     "mensajes": [
+      {
+       "de": "negocio",
+       "texto": "¿Te reservo una revisión esta semana?",
+       "opciones": [
+        "Mar 10:00",
+        "Mié 18:30",
+        "Jue 12:00"
+       ],
+       "elegida": "Mié 18:30"
+      },
+      {
+       "de": "cliente",
+       "texto": "Mié 18:30"
+      },
+      {
+       "de": "negocio",
+       "texto": "¡Hecho! Te esperamos el miércoles a las 18:30."
+      }
+     ],
+     "voz": "Y tercero: elige hora, y se apunta sola.",
+     "cap": "Elige hora y se *apunta* sola."
+    },
+    {
+     "tipo": "persona",
+     "set": "clinica",
+     "persona": "fisio",
+     "cara": "happy",
+     "saluda": true,
+     "pie": {
+      "icono": "cal",
+      "texto": "Agenda completa"
+     },
+     "voz": "Tratar sabes. Lo difícil es que vuelvan.",
+     "cap": "Tratar sabes. Lo difícil es que *vuelvan*."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "AGENDA",
+     "respuesta": "¡Hola! Te enseño cómo quedaría\nel asistente de citas en tu\nclínica.",
+     "voz": "¿Tienes clínica? Comenta AGENDA, y te enseño cómo quedaría la tuya.",
+     "cap": "¿Tienes clínica? Comenta *AGENDA* y te enseño cómo quedaría la tuya."
+    }
+   ]
+  },
+  {
+   "id": "r04",
+   "fecha": "2026-12-13T13:04",
+   "palabra": "",
+   "texto": "Chatbots, CRMs y automatizaciones para el negocio real que tienes.\n\nHerramientas a medida, no plantillas de agencia. Y si ya existe algo mejor que lo que te podemos hacer, te lo decimos.\n\nCuéntame qué te quita tiempo 👉 trovikai.com",
+   "hashtags": "#trovikai #inteligenciaartificial #asturias #oviedo #automatizacion",
+   "portada": {
+    "eyebrow": "TROVIK AI",
+    "titulo": "Qué hacemos en *20 segundos*",
+    "icono": "spark"
+   },
+   "escenas": [
+    {
+     "tipo": "titular",
+     "eyebrow": "IA aplicada a negocios reales · Asturias",
+     "texto": "Chatbots, CRMs y *automatizaciones*.",
+     "voz": "Chatbots, CRMs y automatizaciones. Para el negocio real que tienes."
+    },
+    {
+     "tipo": "tarjetas",
+     "eyebrow": "Lo que construimos",
+     "titulo": "Herramientas a medida, no *plantillas* de agencia.",
+     "items": [
+      {
+       "icono": "chat",
+       "titulo": "Chatbots (web y WhatsApp)",
+       "texto": "Atiende consultas y reservas a cualquier hora."
+      },
+      {
+       "icono": "users",
+       "titulo": "CRM a medida",
+       "texto": "Tus clientes, citas y seguimientos en un sitio."
+      },
+      {
+       "icono": "shield",
+       "titulo": "Asistente Jurídico",
+       "texto": "Borradores de escritos a partir de la demanda."
+      }
+     ],
+     "voz": "Herramientas a medida, no plantillas de agencia."
+    },
+    {
+     "tipo": "titular",
+     "eyebrow": "Cómo trabajamos",
+     "texto": "Si ya existe algo mejor que lo que te podemos hacer, *te lo decimos*.",
+     "tam": 86,
+     "voz": "Y si ya existe algo mejor que lo que te podemos hacer, te lo decimos."
+    },
+    {
+     "tipo": "logo",
+     "texto": "Cuéntame qué te quita tiempo y lo vemos.",
+     "voz": "Cuéntame qué te quita tiempo, y lo vemos. Trovik AI."
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "fecha": "2026-12-13T21:04",
+   "palabra": "SELLOS",
+   "texto": "Si tuviera una barbería, no haría descuentos… y aun así no me faltarían clientes 💈\n\nComenta SELLOS y te enseño cómo quedaría en la tuya 👇",
+   "hashtags": "#barberia #barbershop #fidelizacion #negociolocal #asturias",
+   "portada": {
+    "eyebrow": "BARBERÍAS",
+    "titulo": "Si tuviera una *barbería*…",
+    "icono": "users"
+   },
+   "escenas": [
+    {
+     "tipo": "persona",
+     "set": "barberia",
+     "persona": "barbero",
+     "cara": "stress",
+     "voz": "Si tuviera una barbería, no haría descuentos...",
+     "cap": "Si tuviera una *barbería*, no haría descuentos...",
+     "notas": [
+      "¿Hay hueco hoy?",
+      "¿Hacéis precio?"
+     ]
+    },
+    {
+     "tipo": "sector",
+     "sector": "Las barberías",
+     "texto": "Lo difícil no es cortar. Es que *vuelvan*.",
+     "voz": "Porque lo difícil no es cortar. Es que vuelvan."
+    },
+    {
+     "tipo": "sellos",
+     "paso": 1,
+     "negocio": "Barbería Norte",
+     "total": 10,
+     "llenos": 7,
+     "premio": "Un corte gratis",
+     "aviso": "¡Te falta 1 sello!",
+     "voz": "Primero: cada corte suma un sello en el móvil del cliente.",
+     "cap": "Cada corte suma un *sello* en su móvil."
+    },
+    {
+     "tipo": "movil",
+     "paso": 2,
+     "dia": "martes, 15 de diciembre",
+     "hora": "18:05",
+     "avisos": [
+      {
+       "app": "Barbería Norte",
+       "titulo": "¿Repasamos ese fade?",
+       "texto": "Hace 4 semanas de tu corte",
+       "icono": "clock"
+      }
+     ],
+     "voz": "Segundo: si lleva cuatro semanas sin venir, le llega un aviso solo.",
+     "cap": "Si tarda en volver, le llega un *aviso* solo."
+    },
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "Sin sistema",
+      "items": [
+       "Descuentos para llenar",
+       "Clientes que no vuelven",
+       "Huecos vacíos"
+      ]
+     },
+     "der": {
+      "titulo": "Con Trovik",
+      "items": [
+       "Sellos y premios",
+       "Avisos automáticos",
+       "Agenda llena"
+      ]
+     },
+     "voz": "Menos descuentos, y más clientes que vuelven.",
+     "cap": "Menos descuentos. Más clientes que *vuelven*."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "SELLOS",
+     "respuesta": "¡Hola! Te enseño cómo quedaría\nla tarjeta de sellos en tu\nbarbería.",
+     "voz": "¿Tienes barbería? Comenta SELLOS, y te enseño cómo quedaría la tuya.",
+     "cap": "¿Tienes barbería? Comenta *SELLOS* y te enseño cómo quedaría."
+    }
+   ]
+  }
+ ],
+ "carruseles": [
+  {
+   "id": "c01",
+   "fecha": "2026-12-11T17:34",
+   "texto": "¿Tu negocio necesita IA? 5 señales de que sí… y 2 de que no.\n\nPorque no todo el mundo la necesita, y prefiero decírtelo antes de venderte nada.\n\nGuárdalo y escríbeme si te ves en alguna 📩",
+   "hashtags": "#inteligenciaartificial #automatizacion #pymes #negociolocal #emprendedores #asturias",
+   "slides": [
+    {
+     "tipo": "portada",
+     "eyebrow": "Guía rápida",
+     "titulo": "¿Tu negocio necesita *IA*?",
+     "texto": "5 señales de que sí. Y 2 de que no, porque no todo el mundo la necesita.",
+     "iconos": [
+      "chat",
+      "users",
+      "bolt",
+      "doc"
+     ]
+    },
+    {
+     "tipo": "punto",
+     "num": "01",
+     "etiqueta": "Señal",
+     "titulo": "Contestas las mismas *preguntas* todos los días.",
+     "texto": "Horarios, precios, si hay hueco… Un chatbot responde eso al momento y tú solo entras cuando hace falta.",
+     "icono": "chat"
+    },
+    {
+     "tipo": "punto",
+     "num": "02",
+     "etiqueta": "Señal",
+     "titulo": "Pierdes clientes por no *responder* a tiempo.",
+     "texto": "Si un mensaje de las 23:00 lo contestas a las 10:00, ese cliente ya ha reservado en otro sitio.",
+     "icono": "clock"
+    },
+    {
+     "tipo": "punto",
+     "num": "03",
+     "etiqueta": "Señal",
+     "titulo": "Tus clientes viven en una *libreta* o en un Excel.",
+     "texto": "Un CRM sencillo te dice quién tiene que volver, a quién llamar y qué le vendiste la última vez.",
+     "icono": "users"
+    },
+    {
+     "tipo": "punto",
+     "num": "04",
+     "etiqueta": "Señal",
+     "titulo": "Pasas horas *copiando* datos de un sitio a otro.",
+     "texto": "Formularios, correos, facturas: pasar datos a mano es justo lo que mejor se automatiza.",
+     "icono": "bolt"
+    },
+    {
+     "tipo": "punto",
+     "num": "05",
+     "etiqueta": "Señal",
+     "titulo": "Redactas documentos que se *parecen* mucho entre sí.",
+     "texto": "Presupuestos, escritos, contratos: la IA te deja un borrador y tú lo revisas.",
+     "icono": "doc"
+    },
+    {
+     "tipo": "lista",
+     "eyebrow": "Y ahora, con sinceridad",
+     "titulo": "2 señales de que *no* la necesitas (todavía)",
+     "items": [
+      "Lo tuyo se resuelve con una herramienta que ya existe y es más barata.",
+      "Aún no tienes claro cómo trabajas: primero se ordena el proceso y luego se automatiza."
+     ],
+     "marca": "x"
+    },
+    {
+     "tipo": "cta",
+     "titulo": "¿Te has visto en *alguna*?",
+     "texto": "Escríbeme y te digo con sinceridad si te merece la pena. Si no, también te lo digo.",
+     "boton": "Escríbeme por DM"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "fecha": "2026-12-12T17:34",
+   "texto": "Un cliente te escribe a las 23:00. Lo que pasa sin agente… y lo que pasa con agente.\n\nComenta AGENTE y te enseño uno funcionando 👇",
+   "hashtags": "#whatsappbusiness #chatbot #atencionalcliente #negociolocal #automatizacion #asturias",
+   "slides": [
+    {
+     "tipo": "portada",
+     "eyebrow": "Caso práctico",
+     "titulo": "Un cliente te escribe a las *23:00*. ¿Qué pasa?",
+     "texto": "Lo mismo, contado dos veces: sin agente y con agente.",
+     "iconos": [
+      "chat",
+      "clock",
+      "cal",
+      "check"
+     ]
+    },
+    {
+     "tipo": "linea",
+     "eyebrow": "Sin agente",
+     "titulo": "Contestas tú… *por la mañana*.",
+     "buena": false,
+     "filas": [
+      [
+       "23:00",
+       "«¿Tenéis cita mañana?»"
+      ],
+      [
+       "23:05",
+       "Nadie contesta"
+      ],
+      [
+       "23:20",
+       "Escribe a otro sitio"
+      ],
+      [
+       "09:30",
+       "Le respondes… tarde"
+      ]
+     ]
+    },
+    {
+     "tipo": "linea",
+     "eyebrow": "Con agente",
+     "titulo": "Se resuelve *en un minuto*.",
+     "buena": true,
+     "filas": [
+      [
+       "23:00",
+       "«¿Tenéis cita mañana?»"
+      ],
+      [
+       "23:00",
+       "Le ofrece las horas libres"
+      ],
+      [
+       "23:01",
+       "Elige las 10:30"
+      ],
+      [
+       "23:01",
+       "Cita en tu agenda, con aviso"
+      ]
+     ]
+    },
+    {
+     "tipo": "lista",
+     "eyebrow": "Lo que necesita",
+     "titulo": "Qué le das al agente para que *funcione*",
+     "items": [
+      "Tu horario y tus servicios",
+      "Tus precios (los reales)",
+      "Acceso a tu agenda",
+      "Qué casos te tiene que pasar a ti"
+     ]
+    },
+    {
+     "tipo": "punto",
+     "num": "NO",
+     "etiqueta": "Lo que no hace",
+     "titulo": "No se *inventa* nada.",
+     "texto": "Si no sabe un precio o algo se sale de lo normal, no improvisa: te pasa la conversación a ti.",
+     "icono": "shield"
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Comenta *AGENTE* y te enseño uno",
+     "texto": "Te mando por DM cómo quedaría en tu negocio, con tus horarios y tus servicios.",
+     "boton": "Comenta AGENTE"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "fecha": "2026-12-13T17:34",
+   "texto": "6 preguntas antes de contratar una agencia de IA. Si no te saben responder a estas, sigue buscando.\n\nGuárdalo para cuando lo necesites 🔖",
+   "hashtags": "#inteligenciaartificial #agenciaia #pymes #emprendedores #digitalizacion #asturias",
+   "slides": [
+    {
+     "tipo": "portada",
+     "eyebrow": "Antes de firmar nada",
+     "titulo": "6 preguntas antes de contratar una *agencia de IA*",
+     "texto": "Guárdalo. Si no te saben responder a estas, sigue buscando.",
+     "iconos": [
+      "q",
+      "shield",
+      "euro",
+      "check"
+     ]
+    },
+    {
+     "tipo": "punto",
+     "num": "01",
+     "etiqueta": "Pregunta",
+     "titulo": "¿Me enseñas algo *funcionando*?",
+     "texto": "No una presentación bonita: una demo con datos parecidos a los de tu negocio.",
+     "icono": "spark"
+    },
+    {
+     "tipo": "punto",
+     "num": "02",
+     "etiqueta": "Pregunta",
+     "titulo": "¿De quién son mis *datos*?",
+     "texto": "Tienen que ser tuyos, y tienes que poder llevártelos si un día te vas.",
+     "icono": "shield"
+    },
+    {
+     "tipo": "punto",
+     "num": "03",
+     "etiqueta": "Pregunta",
+     "titulo": "¿Cuánto cuesta *al mes*, no solo al empezar?",
+     "texto": "Pregunta también por el gasto de uso de la IA. Es lo que más sorpresas da.",
+     "icono": "euro"
+    },
+    {
+     "tipo": "punto",
+     "num": "04",
+     "etiqueta": "Pregunta",
+     "titulo": "¿Qué pasa si algo *falla*?",
+     "texto": "Quién lo arregla, en cuánto tiempo y cómo te enteras tú.",
+     "icono": "clock"
+    },
+    {
+     "tipo": "punto",
+     "num": "05",
+     "etiqueta": "Pregunta",
+     "titulo": "¿Lo puedo *probar* antes de pagar?",
+     "texto": "Si no te dejan probar nada, desconfía.",
+     "icono": "check"
+    },
+    {
+     "tipo": "punto",
+     "num": "06",
+     "etiqueta": "Pregunta",
+     "titulo": "¿Hay algo que ya exista y sea *mejor*?",
+     "texto": "Una agencia honesta te lo dice aunque pierda la venta.",
+     "icono": "users"
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Pregúntame las *6* a mí",
+     "texto": "Te respondo a todas antes de empezar nada. Sin compromiso.",
+     "boton": "Pregúntame por DM"
+    }
+   ]
+  }
+ ]
+}
