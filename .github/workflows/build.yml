@@ -1,0 +1,45 @@
+name: Montar contenido
+on:
+  push:
+    paths: ["semanas/**/guion.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: montar
+  cancel-in-progress: false
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Caché de modelo y voces
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            .cache-voz
+          key: tts-${{ github.run_id }}
+          restore-keys: tts-
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile scipy numpy playwright
+          python -m playwright install --with-deps chromium
+      - name: Montar semanas pendientes
+        run: |
+          for d in semanas/*/; do
+            if [ -f "$d/guion.json" ]; then echo "== $d"; python scripts/build.py "$d"; fi
+          done
+      - name: Guardar resultados
+        run: |
+          git config user.name "trovik-bot"
+          git config user.email "trovik-bot@users.noreply.github.com"
+          git add semanas/*/out
+          git diff --cached --quiet || git commit -m "Contenido montado"
+          git pull --rebase -q || true
+          git push

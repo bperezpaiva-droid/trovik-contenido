@@ -1,0 +1,20 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;font-weight:500;src:url(fonts/space-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:SG;font-weight:600;src:url(fonts/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:SG;font-weight:700;src:url(fonts/space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:IN;font-weight:500;src:url(fonts/inter-latin-500-normal.woff2)}
+@font-face{font-family:IN;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:IN;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2)}
+html,body{margin:0}canvas{display:block}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="base.js"></script>
+<script src="piezas.js"></script>
+<script src="plantillas.js"></script>
+<script>
+let SC=[],DUR=[];
+window.setGuion=(escenas,dur)=>{SC=escenas;DUR=dur;return DUR.reduce((a,b)=>a+b,0);};
+function render(t){let i=0,a=0;while(i<DUR.length-1&&t>=a+DUR[i]){a+=DUR[i];i++;}drawScene(SC[i],t-a,DUR[i],t,i,SC.length);}
+window.frame=t=>{render(t);return cv.toDataURL('image/jpeg',.9).split(',')[1];};
+window.ready=Promise.all(['500 40px SG','600 40px SG','700 40px SG','500 20px IN','600 20px IN','700 20px IN','500 20px JB'].map(f=>document.fonts.load(f)));
+</script></body></html>

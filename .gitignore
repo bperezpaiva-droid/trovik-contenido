@@ -1,0 +1,3 @@
+.cache-voz/
+semanas/*/out/_*/
+__pycache__/
