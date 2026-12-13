@@ -1,0 +1,1526 @@
+{
+ "semana": "2026-12-14",
+ "reels": [
+  {
+   "id": "r01",
+   "fecha": "2026-12-14T13:04",
+   "palabra": "AGENDA",
+   "texto": "Si tuviera un taller, no llamaría a nadie para la revisión… y aun así volverían todos 🔧\n\n1️⃣ Cada coche queda en un CRM con su matrícula y su última visita.\n2️⃣ Cuando toca revisión o ITV, al cliente le llega un WhatsApp solo.\n3️⃣ Elige día y la cita entra en tu agenda.\n\nArreglar coches sabes. Lo difícil es acordarte de cada cliente.\n\n¿Tienes taller? Comenta AGENDA y te enseño cómo quedaría el tuyo 👇",
+   "hashtags": "#taller #mecanica #talleresmecanicos #crm #inteligenciaartificial #asturias",
+   "portada": {
+    "eyebrow": "TALLERES",
+    "titulo": "Si tuviera un *taller*…",
+    "icono": "cal"
+   },
+   "escenas": [
+    {
+     "tipo": "persona",
+     "set": "taller",
+     "persona": "mecanico",
+     "cara": "stress",
+     "voz": "Si tuviera un taller, no llamaría a nadie para recordarle la revisión...",
+     "cap": "Si tuviera un *taller*, no llamaría a nadie...",
+     "notas": [
+      "Llamar a Pérez (ITV)",
+      "¿Cuándo vino el Golf?",
+      "Revisión del Ibiza",
+      "Mirar libreta"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "paso": 1,
+     "titulo": "Clientes del taller",
+     "filas": [
+      {
+       "nombre": "Seat Ibiza · 1234 KLM",
+       "sub": "Última visita: junio",
+       "etiqueta": "Revisión"
+      },
+      {
+       "nombre": "VW Golf · 5678 JHG",
+       "sub": "ITV en enero",
+       "etiqueta": "ITV",
+       "alerta": true
+      },
+      {
+       "nombre": "Renault Clio · 9012 LBN",
+       "sub": "Cambio de aceite",
+       "etiqueta": "Al día"
+      }
+     ],
+     "voz": "Primero: cada coche queda en un CRM, con su matrícula y su última visita.",
+     "cap": "Cada coche queda en un *CRM* con su historial."
+    },
+    {
+     "tipo": "movil",
+     "paso": 2,
+     "dia": "lunes, 14 de diciembre",
+     "hora": "10:15",
+     "avisos": [
+      {
+       "app": "Taller",
+       "titulo": "Tu Golf pasa la ITV en enero",
+       "texto": "¿Le hacemos la pre-ITV?",
+       "icono": "clock"
+      }
+     ],
+     "voz": "Segundo: cuando toca revisión o ITV, al cliente le llega un WhatsApp solo.",
+     "cap": "Cuando toca *ITV*, le llega un WhatsApp solo."
+    },
+    {
+     "tipo": "chat",
+     "paso": 3,
+     "nombre": "Taller",
+     "sub": "responde al momento",
+     "mensajes": [
+      {
+       "de": "cliente",
+       "texto": "Sí, ¿cuándo podéis?"
+      },
+      {
+       "de": "negocio",
+       "texto": "Tengo hueco el jueves o el viernes por la mañana. ¿Cuál te viene mejor?",
+       "opciones": [
+        "Jueves 9:00",
+        "Viernes 10:30"
+       ],
+       "elegida": 0
+      }
+     ],
+     "voz": "Y tercero: el cliente elige día, y la cita entra en tu agenda.",
+     "cap": "Elige día y la cita entra en tu *agenda*."
+    },
+    {
+     "tipo": "agenda",
+     "titulo": "Jueves 17",
+     "filas": [
+      {
+       "hora": "09:00",
+       "texto": "Golf · pre-ITV",
+       "nueva": true
+      },
+      {
+       "hora": "11:00",
+       "texto": "Ibiza · revisión"
+      },
+      {
+       "hora": "12:30",
+       "texto": "Clio · aceite"
+      }
+     ],
+     "voz": "Sin una sola llamada.",
+     "cap": "Sin una sola *llamada*."
+    },
+    {
+     "tipo": "persona",
+     "set": "taller",
+     "persona": "mecanico",
+     "cara": "happy",
+     "voz": "Arreglar coches sabes. Lo difícil es acordarte de cada cliente.",
+     "cap": "Arreglar coches sabes. Lo difícil es *acordarte* de cada cliente.",
+     "saluda": true
+    },
+    {
+     "tipo": "cta",
+     "palabra": "AGENDA",
+     "respuesta": "¡Hola! Te enseño cómo quedaría\nel CRM con avisos en tu\ntaller.",
+     "voz": "¿Tienes taller? Comenta AGENDA, y te enseño cómo quedaría el tuyo.",
+     "cap": "¿Tienes taller? Comenta *AGENDA* y te enseño cómo quedaría."
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "fecha": "2026-12-14T21:04",
+   "palabra": "SUSCRIPCIÓN",
+   "texto": "Los gimnasios no pierden socios en enero. Los pierden en marzo, sin enterarse 🏋️\n\n1️⃣ Las cuotas se cobran solas cada mes.\n2️⃣ Si un pago falla, el socio recibe un aviso amable, sin que tú persigas a nadie.\n3️⃣ Si alguien deja de venir, te enteras antes de que se dé de baja.\n\n¿Tienes gimnasio o estudio? Comenta SUSCRIPCIÓN y te enseño cómo funcionaría en el tuyo 👇",
+   "hashtags": "#gimnasio #fitness #entrenadorpersonal #automatizacion #inteligenciaartificial #negociolocal",
+   "portada": {
+    "eyebrow": "GIMNASIOS",
+    "titulo": "Socios que se van *sin avisar*",
+    "icono": "users"
+   },
+   "escenas": [
+    {
+     "tipo": "sector",
+     "sector": "Los gimnasios",
+     "texto": "No pierden socios en enero. Los pierden en *marzo*.",
+     "voz": "Los gimnasios no pierden socios en enero. Los pierden en marzo, sin enterarse."
+    },
+    {
+     "tipo": "persona",
+     "set": "gimnasio",
+     "persona": "entrenador",
+     "cara": "stress",
+     "voz": "Y mientras, tú persiguiendo cuotas por WhatsApp.",
+     "cap": "Y tú persiguiendo *cuotas* por WhatsApp.",
+     "notas": [
+      "Cobrar a Marta",
+      "¿Pagó Luis?",
+      "Recibo devuelto",
+      "Llamar a Ana"
+     ]
+    },
+    {
+     "tipo": "movil",
+     "paso": 1,
+     "dia": "1 de enero",
+     "hora": "08:00",
+     "avisos": [
+      {
+       "app": "Gimnasio",
+       "titulo": "Cuota de enero cobrada",
+       "texto": "Gracias, nos vemos hoy 💪",
+       "icono": "check"
+      }
+     ],
+     "voz": "Primero: las cuotas se cobran solas, cada mes.",
+     "cap": "Las cuotas se cobran *solas* cada mes."
+    },
+    {
+     "tipo": "chat",
+     "paso": 2,
+     "nombre": "Gimnasio",
+     "sub": "aviso automático",
+     "mensajes": [
+      {
+       "de": "negocio",
+       "texto": "Hola Luis, el cobro de este mes no ha pasado. ¿Te mando el enlace para actualizar la tarjeta?"
+      },
+      {
+       "de": "cliente",
+       "texto": "Uy sí, cambié de banco. Mándamelo"
+      }
+     ],
+     "voz": "Segundo: si un pago falla, el socio recibe un aviso amable. Sin que persigas a nadie.",
+     "cap": "Si un pago falla, le llega un aviso *amable*."
+    },
+    {
+     "tipo": "lista",
+     "paso": 3,
+     "titulo": "Socios en riesgo",
+     "filas": [
+      {
+       "nombre": "Marta G.",
+       "sub": "3 semanas sin venir",
+       "etiqueta": "Escribir",
+       "alerta": true
+      },
+      {
+       "nombre": "Luis P.",
+       "sub": "Viene 3 veces/semana",
+       "etiqueta": "Activo"
+      },
+      {
+       "nombre": "Ana R.",
+       "sub": "2 semanas sin venir",
+       "etiqueta": "Ojo",
+       "alerta": true
+      }
+     ],
+     "voz": "Y tercero: si alguien deja de venir, te enteras antes de que se dé de baja.",
+     "cap": "Te enteras *antes* de que se dé de baja."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "SUSCRIPCIÓN",
+     "respuesta": "¡Hola! Te enseño cómo quedarían\nlas cuotas automáticas en tu\ngimnasio.",
+     "voz": "¿Tienes gimnasio o estudio? Comenta SUSCRIPCIÓN, y te enseño cómo funcionaría.",
+     "cap": "Comenta *SUSCRIPCIÓN* y te enseño cómo funcionaría."
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "fecha": "2026-12-15T13:04",
+   "palabra": "AGENTE",
+   "texto": "Inmobiliaria: contestar los leads a mano vs. con un agente de WhatsApp 🏠\n\nA mano: respondes horas después, preguntas lo mismo diez veces y enseñas pisos a gente que no puede comprarlos.\n\nCon agente: responde al momento, pregunta zona, presupuesto y plazos, y solo te pasa los que encajan, con la visita ya propuesta.\n\nComenta AGENTE y te enseño cómo filtraría los tuyos 👇",
+   "hashtags": "#inmobiliaria #agenteinmobiliario #realestate #whatsappbusiness #inteligenciaartificial #asturias",
+   "portada": {
+    "eyebrow": "INMOBILIARIAS",
+    "titulo": "Leads a mano vs. con *agente*",
+    "icono": "chat"
+   },
+   "escenas": [
+    {
+     "tipo": "titular",
+     "eyebrow": "Inmobiliarias",
+     "texto": "Llega un lead a las 22:00. ¿Quién le *contesta*?",
+     "voz": "Llega un lead del portal a las diez de la noche. ¿Quién le contesta?"
+    },
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "A mano",
+      "items": [
+       "Respondes al día siguiente",
+       "Preguntas lo mismo 10 veces",
+       "Visitas que no encajan"
+      ]
+     },
+     "der": {
+      "titulo": "Con agente",
+      "items": [
+       "Responde al momento",
+       "Pregunta zona y presupuesto",
+       "Solo te pasa los buenos"
+      ]
+     },
+     "voz": "A mano, respondes tarde y enseñas pisos a quien no encaja. Con agente, responde al momento y filtra por ti.",
+     "cap": "Respondes tarde vs. responde al *momento*."
+    },
+    {
+     "tipo": "chat",
+     "nombre": "Inmobiliaria",
+     "sub": "agente de WhatsApp",
+     "mensajes": [
+      {
+       "de": "cliente",
+       "texto": "Hola, me interesa el piso de la calle Uría"
+      },
+      {
+       "de": "negocio",
+       "texto": "¡Hola! ¿Buscas para comprar o alquilar? ¿Y con qué presupuesto, más o menos?",
+       "opciones": [
+        "Comprar",
+        "Alquilar"
+       ],
+       "elegida": 0
+      }
+     ],
+     "voz": "Pregunta lo que tú preguntarías: compra o alquiler, presupuesto y plazos.",
+     "cap": "Pregunta lo que tú *preguntarías*."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Leads de hoy",
+     "filas": [
+      {
+       "nombre": "Carmen L.",
+       "sub": "Compra · encaja",
+       "etiqueta": "Visita jueves"
+      },
+      {
+       "nombre": "David M.",
+       "sub": "Presupuesto bajo",
+       "etiqueta": "Descartado"
+      },
+      {
+       "nombre": "Sara P.",
+       "sub": "Compra · hipoteca aprobada",
+       "etiqueta": "Llamar",
+       "alerta": true
+      }
+     ],
+     "voz": "Y a ti solo te llegan los que encajan, con la visita ya propuesta.",
+     "cap": "Solo te llegan los que *encajan*."
+    },
+    {
+     "tipo": "titular",
+     "eyebrow": "Tú decides",
+     "texto": "Lo que se sale de lo normal, te lo pasa *a ti*.",
+     "tam": 86,
+     "voz": "Y lo que se sale de lo normal, te lo pasa a ti."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "AGENTE",
+     "respuesta": "¡Hola! Te enseño cómo filtraría\nel agente los leads de tu\ninmobiliaria.",
+     "voz": "Comenta AGENTE, y te enseño cómo filtraría los tuyos.",
+     "cap": "Comenta *AGENTE* y te enseño cómo filtraría los tuyos."
+    }
+   ]
+  },
+  {
+   "id": "r04",
+   "fecha": "2026-12-15T21:04",
+   "palabra": "GOOGLE",
+   "texto": "Cuando alguien busca «cerca de mí», Google decide en segundos a quién enseña 🔎\n\nY casi siempre mira tres cosas:\n⭐ Cuántas reseñas tienes y si son recientes.\n🕒 Si tu ficha está completa y al día.\n💬 Si respondes a las reseñas.\n\nLa buena noticia: pedir reseñas y contestarlas se puede automatizar.\n\nComenta GOOGLE y te cuento cómo lo haría en tu negocio 👇",
+   "hashtags": "#googlemaps #resenas #negociolocal #marketinglocal #inteligenciaartificial #pymes",
+   "portada": {
+    "eyebrow": "GOOGLE",
+    "titulo": "Por qué Google enseña a *tu competencia*",
+    "icono": "q"
+   },
+   "escenas": [
+    {
+     "tipo": "titular",
+     "eyebrow": "Búsquedas «cerca de mí»",
+     "texto": "Google decide en segundos a quién *enseña*.",
+     "voz": "Cuando alguien busca cerca de mí, Google decide en segundos a quién enseña."
+    },
+    {
+     "tipo": "tarjetas",
+     "eyebrow": "Lo que más pesa",
+     "titulo": "Tres cosas que mira *antes* de enseñarte",
+     "items": [
+      {
+       "icono": "check",
+       "titulo": "Reseñas recientes",
+       "texto": "No solo cuántas: que sigan llegando."
+      },
+      {
+       "icono": "clock",
+       "titulo": "Ficha al día",
+       "texto": "Horario, fotos, servicios y teléfono."
+      },
+      {
+       "icono": "chat",
+       "titulo": "Respuestas",
+       "texto": "Que contestes a lo que te escriben."
+      }
+     ],
+     "voz": "Reseñas recientes, una ficha al día, y que respondas a lo que te escriben.",
+     "cap": "Reseñas, ficha y *respuestas*."
+    },
+    {
+     "tipo": "titular",
+     "eyebrow": "La buena noticia",
+     "texto": "Pedir reseñas y contestarlas se puede *automatizar*.",
+     "tam": 86,
+     "voz": "La buena noticia: pedir reseñas y contestarlas se puede automatizar."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "GOOGLE",
+     "respuesta": "¡Hola! Te cuento cómo pedir\nreseñas de forma automática\nen tu negocio.",
+     "voz": "Comenta GOOGLE, y te cuento cómo lo haría en tu negocio.",
+     "cap": "Comenta *GOOGLE* y te cuento cómo lo haría."
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "fecha": "2026-12-16T13:04",
+   "palabra": "AGENDA",
+   "texto": "Si tuviera una clínica dental, una cancelación no sería un hueco perdido 🦷\n\n1️⃣ El paciente cancela por WhatsApp, sin llamar.\n2️⃣ El sistema avisa al primero de la lista de espera.\n3️⃣ Acepta, y el hueco se rellena solo.\n\nTratar sabes. Lo difícil es que la agenda no tenga agujeros.\n\n¿Tienes clínica? Comenta AGENDA y te enseño cómo quedaría la tuya 👇",
+   "hashtags": "#clinicadental #dentista #odontologia #citas #inteligenciaartificial #asturias",
+   "portada": {
+    "eyebrow": "CLÍNICAS DENTALES",
+    "titulo": "Si tuviera una *clínica dental*…",
+    "icono": "cal"
+   },
+   "escenas": [
+    {
+     "tipo": "persona",
+     "set": "clinica",
+     "persona": "dentista",
+     "cara": "stress",
+     "voz": "Si tuviera una clínica dental, una cancelación no sería un hueco perdido...",
+     "cap": "Si tuviera una *clínica dental*...",
+     "notas": [
+      "Cancela las 10:00",
+      "¿Quién podía venir?",
+      "Llamar a lista espera",
+      "Hueco 12:30"
+     ]
+    },
+    {
+     "tipo": "chat",
+     "paso": 1,
+     "nombre": "Clínica",
+     "sub": "responde al momento",
+     "mensajes": [
+      {
+       "de": "cliente",
+       "texto": "Hola, no puedo ir mañana a las 10, lo siento"
+      },
+      {
+       "de": "negocio",
+       "texto": "Sin problema, Elena. ¿Te busco otro día?",
+       "opciones": [
+        "Sí, la semana que viene",
+        "Ya te escribo"
+       ],
+       "elegida": 0
+      }
+     ],
+     "voz": "Primero: el paciente cancela por WhatsApp, sin tener que llamar.",
+     "cap": "Cancela por *WhatsApp*, sin llamar."
+    },
+    {
+     "tipo": "movil",
+     "paso": 2,
+     "dia": "miércoles, 16 de diciembre",
+     "hora": "16:40",
+     "avisos": [
+      {
+       "app": "Clínica",
+       "titulo": "Se ha liberado un hueco",
+       "texto": "Mañana 10:00 · ¿Lo quieres?",
+       "icono": "cal"
+      }
+     ],
+     "voz": "Segundo: el sistema avisa al primero de la lista de espera.",
+     "cap": "Avisa al primero de la *lista de espera*."
+    },
+    {
+     "tipo": "agenda",
+     "paso": 3,
+     "titulo": "Jueves 17",
+     "filas": [
+      {
+       "hora": "09:00",
+       "texto": "Revisión · Pablo"
+      },
+      {
+       "hora": "10:00",
+       "texto": "Limpieza · Irene",
+       "nueva": true
+      },
+      {
+       "hora": "11:00",
+       "texto": "Empaste · Jorge"
+      }
+     ],
+     "voz": "Y tercero: acepta, y el hueco se rellena solo.",
+     "cap": "Acepta y el hueco se *rellena* solo."
+    },
+    {
+     "tipo": "persona",
+     "set": "clinica",
+     "persona": "dentista",
+     "cara": "happy",
+     "voz": "Tratar sabes. Lo difícil es que la agenda no tenga agujeros.",
+     "cap": "Tratar sabes. Lo difícil es una agenda sin *agujeros*.",
+     "saluda": true
+    },
+    {
+     "tipo": "cta",
+     "palabra": "AGENDA",
+     "respuesta": "¡Hola! Te enseño cómo quedaría\nla lista de espera automática\nen tu clínica.",
+     "voz": "¿Tienes clínica? Comenta AGENDA, y te enseño cómo quedaría la tuya.",
+     "cap": "¿Tienes clínica? Comenta *AGENDA* y te enseño cómo quedaría."
+    }
+   ]
+  },
+  {
+   "id": "r06",
+   "fecha": "2026-12-16T21:04",
+   "palabra": "QR",
+   "texto": "Las tiendas tienen el mejor escaparate del barrio… y no se quedan con el contacto de nadie 🛍️\n\n1️⃣ Un QR en el mostrador abre tu WhatsApp con un mensaje ya escrito.\n2️⃣ El cliente se apunta a novedades en un toque.\n3️⃣ Cuando llega algo nuevo, se lo mandas a quien le interesa.\n\n¿Tienes tienda? Comenta QR y te enseño cómo quedaría el tuyo 👇",
+   "hashtags": "#comerciolocal #tienda #retail #codigoqr #whatsappbusiness #asturias",
+   "portada": {
+    "eyebrow": "TIENDAS",
+    "titulo": "El cartel que te deja *clientes*",
+    "icono": "arrow"
+   },
+   "escenas": [
+    {
+     "tipo": "sector",
+     "sector": "Las tiendas",
+     "texto": "Entra gente cada día. Y no te quedas con el *contacto* de nadie.",
+     "voz": "Por una tienda entra gente cada día. Y no te quedas con el contacto de nadie."
+    },
+    {
+     "tipo": "persona",
+     "set": "tienda",
+     "persona": "tendera",
+     "cara": "neutral",
+     "voz": "Miran, preguntan, y se van.",
+     "cap": "Miran, preguntan y se *van*.",
+     "notas": [
+      "¿Os llega en la M?",
+      "Vuelvo otro día",
+      "¿Tenéis en azul?"
+     ]
+    },
+    {
+     "tipo": "titular",
+     "paso": 1,
+     "eyebrow": "En el mostrador",
+     "texto": "Un QR que abre tu *WhatsApp*.",
+     "voz": "Primero: un QR en el mostrador abre tu WhatsApp, con el mensaje ya escrito.",
+     "cap": "Un *QR* que abre tu WhatsApp."
+    },
+    {
+     "tipo": "chat",
+     "paso": 2,
+     "nombre": "Tienda",
+     "sub": "mensaje automático",
+     "mensajes": [
+      {
+       "de": "cliente",
+       "texto": "Hola, quiero enterarme de las novedades"
+      },
+      {
+       "de": "negocio",
+       "texto": "¡Hecho! ¿Qué te interesa más?",
+       "opciones": [
+        "Ropa de mujer",
+        "Complementos"
+       ],
+       "elegida": 0
+      }
+     ],
+     "voz": "Segundo: el cliente se apunta a novedades en un toque.",
+     "cap": "Se apunta a novedades en un *toque*."
+    },
+    {
+     "tipo": "movil",
+     "paso": 3,
+     "dia": "viernes, 18 de diciembre",
+     "hora": "11:00",
+     "avisos": [
+      {
+       "app": "Tienda",
+       "titulo": "Ya ha llegado lo nuevo",
+       "texto": "Te guardamos tu talla 🙂",
+       "icono": "spark"
+      }
+     ],
+     "voz": "Y tercero: cuando llega algo nuevo, se lo mandas solo a quien le interesa.",
+     "cap": "Lo nuevo, solo a quien le *interesa*."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "QR",
+     "respuesta": "¡Hola! Te enseño cómo quedaría\nel QR de WhatsApp en tu\ntienda.",
+     "voz": "¿Tienes tienda? Comenta QR, y te enseño cómo quedaría el tuyo.",
+     "cap": "¿Tienes tienda? Comenta *QR* y te enseño cómo quedaría."
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "fecha": "2026-12-17T13:04",
+   "palabra": "ESCRITO",
+   "texto": "Revisar un contrato a mano vs. con un asistente jurídico ⚖️\n\nA mano: lo lees entero, buscas las cláusulas delicadas y apuntas lo que falta.\n\nCon el asistente: subes el contrato, te marca las cláusulas a revisar y te propone redacción. Tú decides y firmas.\n\nNo sustituye tu criterio. Te ahorra la primera lectura.\n\n¿Eres abogado? Comenta ESCRITO y te dejo probarlo 3 días gratis 👇",
+   "hashtags": "#abogados #derecho #contratos #legaltech #inteligenciaartificial",
+   "portada": {
+    "eyebrow": "ABOGADOS",
+    "titulo": "Revisar un contrato: a mano vs. con *IA*",
+    "icono": "doc"
+   },
+   "escenas": [
+    {
+     "tipo": "titular",
+     "eyebrow": "Despachos",
+     "texto": "Te llega un contrato de 30 páginas a las *19:00*.",
+     "voz": "Te llega un contrato de treinta páginas a las siete de la tarde."
+    },
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "A mano",
+      "items": [
+       "Leerlo entero",
+       "Buscar cláusulas delicadas",
+       "Apuntar lo que falta"
+      ]
+     },
+     "der": {
+      "titulo": "Con asistente",
+      "items": [
+       "Lo subes",
+       "Te marca lo que revisar",
+       "Te propone redacción"
+      ]
+     },
+     "voz": "A mano, lo lees entero buscando lo delicado. Con el asistente, lo subes, y te marca lo que hay que revisar.",
+     "cap": "Leerlo entero vs. que te marque lo *importante*."
+    },
+    {
+     "tipo": "subir",
+     "titulo": "Sube el contrato",
+     "archivo": "contrato_arrendamiento.pdf",
+     "sub": "Se analiza en un momento",
+     "voz": "Subes el documento.",
+     "cap": "Subes el *documento*."
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Cláusulas a revisar",
+     "items": [
+      "Duración y prórroga",
+      "Penalización por desistimiento",
+      "Fianza y garantías",
+      "Falta: cláusula de obras"
+     ],
+     "voz": "Te marca las cláusulas a revisar, y lo que echa en falta.",
+     "cap": "Te marca lo que *revisar* y lo que falta."
+    },
+    {
+     "tipo": "documento",
+     "nombre": "Propuesta de redacción",
+     "sello": false,
+     "firma": true,
+     "listo": "Listo para tu revisión",
+     "voz": "No sustituye tu criterio. Te ahorra la primera lectura.",
+     "cap": "No sustituye tu *criterio*. Te ahorra la primera lectura."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "ESCRITO",
+     "respuesta": "¡Hola! Te dejo probar el\nasistente jurídico 3 días\ngratis.",
+     "voz": "¿Eres abogado? Comenta ESCRITO, y te dejo probarlo tres días gratis.",
+     "cap": "¿Eres abogado? Comenta *ESCRITO* y pruébalo 3 días gratis."
+    }
+   ]
+  },
+  {
+   "id": "r08",
+   "fecha": "2026-12-17T21:04",
+   "palabra": "CONTENIDO",
+   "texto": "Si tuviera un bar, no perdería ni un minuto pensando qué subir a Instagram 🍻\n\n1️⃣ Mando una foto del pincho del día por WhatsApp.\n2️⃣ La IA escribe el texto con mi forma de hablar.\n3️⃣ Se publica sola a la hora que más gente mira.\n\nPoner cañas sabes. Lo difícil es acordarte de publicar.\n\n¿Tienes bar? Comenta CONTENIDO y te enseño cómo funcionaría en el tuyo 👇",
+   "hashtags": "#bar #hosteleria #redessociales #marketingdigital #inteligenciaartificial #asturias",
+   "portada": {
+    "eyebrow": "BARES",
+    "titulo": "Si tuviera un *bar*…",
+    "icono": "spark"
+   },
+   "escenas": [
+    {
+     "tipo": "persona",
+     "set": "bar",
+     "persona": "camarero",
+     "cara": "stress",
+     "voz": "Si tuviera un bar, no perdería ni un minuto pensando qué subir a Instagram.",
+     "cap": "Si tuviera un *bar*, no pensaría qué subir a Instagram.",
+     "notas": [
+      "¿Subo el pincho?",
+      "Hace 3 semanas sin publicar",
+      "¿Qué pongo?"
+     ]
+    },
+    {
+     "tipo": "chat",
+     "paso": 1,
+     "nombre": "Asistente de contenido",
+     "sub": "por WhatsApp",
+     "mensajes": [
+      {
+       "de": "cliente",
+       "texto": "📷 Pincho de hoy: tortilla de cecina"
+      },
+      {
+       "de": "negocio",
+       "texto": "Perfecto. Te propongo este texto: «Hoy toca tortilla de cecina. Recién hecha y hasta que se acabe». ¿Lo publico?",
+       "opciones": [
+        "Publicar",
+        "Cambiar texto"
+       ],
+       "elegida": 0
+      }
+     ],
+     "voz": "Primero: mando una foto del pincho del día, por WhatsApp.",
+     "cap": "Mandas una *foto* por WhatsApp."
+    },
+    {
+     "tipo": "titular",
+     "paso": 2,
+     "eyebrow": "El texto",
+     "texto": "Escrito con *tu* forma de hablar.",
+     "voz": "Segundo: la IA escribe el texto, con mi forma de hablar.",
+     "cap": "Con *tu* forma de hablar."
+    },
+    {
+     "tipo": "movil",
+     "paso": 3,
+     "dia": "jueves, 17 de diciembre",
+     "hora": "13:15",
+     "avisos": [
+      {
+       "app": "Instagram",
+       "titulo": "Publicación compartida",
+       "texto": "Tortilla de cecina 🍳",
+       "icono": "check"
+      }
+     ],
+     "voz": "Y tercero: se publica sola, a la hora en que más gente mira.",
+     "cap": "Se publica *sola* a la mejor hora."
+    },
+    {
+     "tipo": "persona",
+     "set": "bar",
+     "persona": "camarero",
+     "cara": "happy",
+     "voz": "Poner cañas sabes. Lo difícil es acordarte de publicar.",
+     "cap": "Poner cañas sabes. Lo difícil es acordarte de *publicar*.",
+     "saluda": true
+    },
+    {
+     "tipo": "cta",
+     "palabra": "CONTENIDO",
+     "respuesta": "¡Hola! Te enseño cómo\npublicarías sin escribir nada\nen tu bar.",
+     "voz": "¿Tienes bar? Comenta CONTENIDO, y te enseño cómo funcionaría.",
+     "cap": "¿Tienes bar? Comenta *CONTENIDO* y te enseño cómo."
+    }
+   ]
+  },
+  {
+   "id": "r09",
+   "fecha": "2026-12-18T13:04",
+   "palabra": "AGENTE",
+   "texto": "3 cosas que un agente de WhatsApp NO debería hacer nunca 🚫\n\n❌ Inventarse un precio o un horario.\n❌ Hacerse pasar por una persona.\n❌ Quedarse con un problema que tiene que ver un humano.\n\nSi te venden uno que hace alguna de las tres, cuidado.\n\nComenta AGENTE y te enseño cómo trabaja uno bien hecho 👇",
+   "hashtags": "#chatbot #whatsappbusiness #atencionalcliente #inteligenciaartificial #pymes #automatizacion",
+   "portada": {
+    "eyebrow": "AGENTES DE WHATSAPP",
+    "titulo": "Lo que un agente *nunca* debería hacer",
+    "icono": "x"
+   },
+   "escenas": [
+    {
+     "tipo": "titular",
+     "eyebrow": "Antes de poner un agente",
+     "texto": "3 cosas que *nunca* debería hacer.",
+     "voz": "Tres cosas que un agente de WhatsApp no debería hacer nunca."
+    },
+    {
+     "tipo": "tarjetas",
+     "eyebrow": "Señales de alarma",
+     "titulo": "Si hace esto, *cuidado*",
+     "items": [
+      {
+       "icono": "x",
+       "titulo": "Inventarse datos",
+       "texto": "Un precio o un horario que no le has dado."
+      },
+      {
+       "icono": "x",
+       "titulo": "Hacerse pasar por persona",
+       "texto": "El cliente tiene que saber con quién habla."
+      },
+      {
+       "icono": "x",
+       "titulo": "Quedarse con todo",
+       "texto": "Lo delicado tiene que pasar a ti."
+      }
+     ],
+     "voz": "Inventarse datos. Hacerse pasar por una persona. Y quedarse con algo que tiene que ver un humano.",
+     "cap": "Inventar, fingir y *quedarse* con todo."
+    },
+    {
+     "tipo": "titular",
+     "eyebrow": "Bien hecho",
+     "texto": "Responde lo que sabe. Lo demás, *te lo pasa*.",
+     "tam": 86,
+     "voz": "Uno bien hecho responde lo que sabe. Y lo demás, te lo pasa."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "AGENTE",
+     "respuesta": "¡Hola! Te enseño cómo trabaja\nun agente de WhatsApp\nbien hecho.",
+     "voz": "Comenta AGENTE, y te enseño cómo trabaja uno bien hecho.",
+     "cap": "Comenta *AGENTE* y te enseño uno bien hecho."
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "fecha": "2026-12-18T21:04",
+   "palabra": "SELLOS",
+   "texto": "Si tuviera una peluquería, mis clientas volverían sin tener que hacer ofertas 💇‍♀️\n\n1️⃣ Cada visita suma un sello en su móvil, sin tarjetas de cartón.\n2️⃣ Cuando le falta poco para el premio, le llega un aviso.\n3️⃣ Reserva su cita desde el mismo mensaje.\n\nPeinar sabes. Lo difícil es que no se vayan a la de enfrente.\n\n¿Tienes peluquería? Comenta SELLOS y te enseño cómo quedaría la tuya 👇",
+   "hashtags": "#peluqueria #salondebelleza #fidelizacion #negociolocal #inteligenciaartificial #asturias",
+   "portada": {
+    "eyebrow": "PELUQUERÍAS",
+    "titulo": "Si tuviera una *peluquería*…",
+    "icono": "users"
+   },
+   "escenas": [
+    {
+     "tipo": "persona",
+     "set": "barberia",
+     "persona": "peluquera",
+     "cara": "stress",
+     "voz": "Si tuviera una peluquería, no haría ofertas para que volvieran...",
+     "cap": "Si tuviera una *peluquería*, no haría ofertas...",
+     "notas": [
+      "¿Dónde está mi tarjeta?",
+      "Se me olvidó",
+      "¿Hay hueco el sábado?"
+     ]
+    },
+    {
+     "tipo": "sellos",
+     "paso": 1,
+     "negocio": "Peluquería Centro",
+     "total": 8,
+     "llenos": 6,
+     "premio": "Un tratamiento gratis",
+     "aviso": "¡Te faltan 2!",
+     "voz": "Primero: cada visita suma un sello en su móvil. Sin tarjetas de cartón.",
+     "cap": "Cada visita suma un *sello* en su móvil."
+    },
+    {
+     "tipo": "movil",
+     "paso": 2,
+     "dia": "viernes, 18 de diciembre",
+     "hora": "17:30",
+     "avisos": [
+      {
+       "app": "Peluquería Centro",
+       "titulo": "¡Estás a 2 sellos!",
+       "texto": "¿Te guardo hora en Navidad?",
+       "icono": "spark"
+      }
+     ],
+     "voz": "Segundo: cuando le falta poco para el premio, le llega un aviso.",
+     "cap": "Cuando le falta poco, le llega un *aviso*."
+    },
+    {
+     "tipo": "chat",
+     "paso": 3,
+     "nombre": "Peluquería Centro",
+     "sub": "responde al momento",
+     "mensajes": [
+      {
+       "de": "cliente",
+       "texto": "Sí! ¿El 23 por la tarde?"
+      },
+      {
+       "de": "negocio",
+       "texto": "Tengo a las 17:00 o a las 18:30.",
+       "opciones": [
+        "17:00",
+        "18:30"
+       ],
+       "elegida": 1
+      }
+     ],
+     "voz": "Y tercero: reserva su cita desde el mismo mensaje.",
+     "cap": "Reserva desde el mismo *mensaje*."
+    },
+    {
+     "tipo": "persona",
+     "set": "barberia",
+     "persona": "peluquera",
+     "cara": "happy",
+     "voz": "Peinar sabes. Lo difícil es que no se vayan a la de enfrente.",
+     "cap": "Peinar sabes. Lo difícil es que no se vayan a la de *enfrente*.",
+     "saluda": true
+    },
+    {
+     "tipo": "cta",
+     "palabra": "SELLOS",
+     "respuesta": "¡Hola! Te enseño cómo quedaría\nla tarjeta de sellos en tu\npeluquería.",
+     "voz": "¿Tienes peluquería? Comenta SELLOS, y te enseño cómo quedaría la tuya.",
+     "cap": "¿Tienes peluquería? Comenta *SELLOS* y te enseño cómo quedaría."
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "fecha": "2026-12-19T13:04",
+   "palabra": "GOOGLE",
+   "texto": "Las academias viven del boca a boca… y el boca a boca ahora está en Google ⭐\n\n1️⃣ Al terminar el curso, al alumno le llega un mensaje para dejar su reseña.\n2️⃣ Un enlace directo, sin buscar nada.\n3️⃣ Cuando alguien busque academia en tu zona, te encontrará arriba.\n\n¿Tienes academia? Comenta GOOGLE y te enseño cómo lo montaría en la tuya 👇",
+   "hashtags": "#academia #formacion #educacion #googlemaps #resenas #asturias",
+   "portada": {
+    "eyebrow": "ACADEMIAS",
+    "titulo": "El boca a boca ahora está en *Google*",
+    "icono": "q"
+   },
+   "escenas": [
+    {
+     "tipo": "sector",
+     "sector": "Las academias",
+     "texto": "Viven del boca a boca. Y el boca a boca ahora está en *Google*.",
+     "voz": "Las academias viven del boca a boca. Y el boca a boca, ahora, está en Google."
+    },
+    {
+     "tipo": "persona",
+     "set": "aula",
+     "persona": "profe",
+     "cara": "neutral",
+     "voz": "Tus alumnos están contentos. Pero nadie lo escribe.",
+     "cap": "Tus alumnos están contentos. Pero nadie lo *escribe*."
+    },
+    {
+     "tipo": "movil",
+     "paso": 1,
+     "dia": "viernes, 19 de junio",
+     "hora": "18:00",
+     "avisos": [
+      {
+       "app": "Academia",
+       "titulo": "¡Enhorabuena por terminar!",
+       "texto": "¿Nos dejas tu opinión? ⭐",
+       "icono": "check"
+      }
+     ],
+     "voz": "Primero: al terminar el curso, al alumno le llega un mensaje para dejar su reseña.",
+     "cap": "Al terminar, le llega un *mensaje*."
+    },
+    {
+     "tipo": "titular",
+     "paso": 2,
+     "eyebrow": "Sin buscar nada",
+     "texto": "Un enlace directo a tu *reseña*.",
+     "voz": "Segundo: un enlace directo, sin buscar nada.",
+     "cap": "Un enlace *directo*."
+    },
+    {
+     "tipo": "google",
+     "paso": 3,
+     "consulta": "academia de inglés cerca de mí",
+     "resultados": [
+      {
+       "nombre": "Tu Academia",
+       "nota": "4,9",
+       "sub": "Reseñas recientes"
+      },
+      {
+       "nombre": "Academia Sol",
+       "nota": "4,3",
+       "sub": "Abierto"
+      },
+      {
+       "nombre": "Idiomas Plus",
+       "nota": "4,1",
+       "sub": "Abierto"
+      }
+     ],
+     "destacado": 0,
+     "voz": "Y tercero: cuando alguien busque academia en tu zona, te encontrará arriba.",
+     "cap": "Cuando te busquen, sales *arriba*."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "GOOGLE",
+     "respuesta": "¡Hola! Te enseño cómo pedir\nreseñas automáticas en tu\nacademia.",
+     "voz": "¿Tienes academia? Comenta GOOGLE, y te enseño cómo lo montaría.",
+     "cap": "¿Tienes academia? Comenta *GOOGLE* y te enseño cómo."
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "fecha": "2026-12-19T21:04",
+   "palabra": "AGENDA",
+   "texto": "Gestoría en cierre de trimestre: perseguir papeles a mano vs. con un CRM que avisa solo 📂\n\nA mano: llamadas, correos y post-its para ver quién ha mandado las facturas.\n\nCon CRM: cada cliente con su estado, recordatorios automáticos por WhatsApp y los documentos llegando a su carpeta.\n\n¿Tienes gestoría? Comenta AGENDA y te enseño cómo quedaría la tuya 👇",
+   "hashtags": "#gestoria #asesoria #autonomos #crm #automatizacion #asturias",
+   "portada": {
+    "eyebrow": "GESTORÍAS",
+    "titulo": "Cierre de trimestre: a mano vs. con *CRM*",
+    "icono": "doc"
+   },
+   "escenas": [
+    {
+     "tipo": "titular",
+     "eyebrow": "Gestorías · enero",
+     "texto": "Cierre de trimestre. Faltan facturas de *medio* mundo.",
+     "voz": "Cierre de trimestre. Y faltan facturas de medio mundo."
+    },
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "A mano",
+      "items": [
+       "Llamadas y correos",
+       "Post-its por la mesa",
+       "Todo el último día"
+      ]
+     },
+     "der": {
+      "titulo": "Con CRM",
+      "items": [
+       "Estado de cada cliente",
+       "Avisos automáticos",
+       "Documentos a su carpeta"
+      ]
+     },
+     "voz": "A mano, persigues papeles con llamadas y post-its. Con un CRM, ves quién falta, y los avisos salen solos.",
+     "cap": "Perseguir papeles vs. que *lleguen* solos."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Trimestre · clientes",
+     "filas": [
+      {
+       "nombre": "Panadería López",
+       "sub": "Facturas recibidas",
+       "etiqueta": "Listo"
+      },
+      {
+       "nombre": "Javier R. (autónomo)",
+       "sub": "Faltan gastos",
+       "etiqueta": "Pendiente",
+       "alerta": true
+      },
+      {
+       "nombre": "Taller Norte",
+       "sub": "Facturas recibidas",
+       "etiqueta": "Listo"
+      }
+     ],
+     "voz": "Cada cliente con su estado, de un vistazo.",
+     "cap": "Cada cliente con su *estado*."
+    },
+    {
+     "tipo": "movil",
+     "dia": "lunes, 11 de enero",
+     "hora": "09:00",
+     "avisos": [
+      {
+       "app": "Gestoría",
+       "titulo": "Nos faltan tus gastos",
+       "texto": "Súbelos aquí antes del 15",
+       "icono": "doc"
+      }
+     ],
+     "voz": "Y al que le falta algo, le llega un recordatorio por WhatsApp.",
+     "cap": "Al que falta, le llega un *recordatorio*."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "AGENDA",
+     "respuesta": "¡Hola! Te enseño cómo quedaría\nel CRM con avisos en tu\ngestoría.",
+     "voz": "¿Tienes gestoría? Comenta AGENDA, y te enseño cómo quedaría la tuya.",
+     "cap": "¿Tienes gestoría? Comenta *AGENDA* y te enseño cómo quedaría."
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "fecha": "2026-12-20T13:04",
+   "palabra": "PEDIDO",
+   "texto": "Si tuviera una pizzería, los pedidos por WhatsApp no me pillarían con las manos en la masa 🍕\n\n1️⃣ El agente enseña la carta y toma el pedido.\n2️⃣ Confirma la hora de recogida y el total.\n3️⃣ El pedido te llega ordenado a cocina.\n\nHacer pizzas sabes. Lo difícil es contestar con harina hasta los codos.\n\n¿Tienes pizzería o comida para llevar? Comenta PEDIDO y te enseño cómo quedaría 👇",
+   "hashtags": "#pizzeria #comidaparallevar #hosteleria #whatsappbusiness #inteligenciaartificial #asturias",
+   "portada": {
+    "eyebrow": "PIZZERÍAS",
+    "titulo": "Si tuviera una *pizzería*…",
+    "icono": "chat"
+   },
+   "escenas": [
+    {
+     "tipo": "persona",
+     "set": "cocina",
+     "persona": "cocinera",
+     "cara": "stress",
+     "voz": "Si tuviera una pizzería, los pedidos por WhatsApp no me pillarían con las manos en la masa.",
+     "cap": "Si tuviera una *pizzería*...",
+     "notas": [
+      "2 barbacoa para las 21",
+      "¿Tenéis sin lactosa?",
+      "¿Cuánto es?",
+      "¿Está ya?"
+     ],
+     "insignia": 18
+    },
+    {
+     "tipo": "chat",
+     "paso": 1,
+     "nombre": "Pizzería",
+     "sub": "pedidos por WhatsApp",
+     "mensajes": [
+      {
+       "de": "cliente",
+       "texto": "Hola! Quiero pedir para recoger"
+      },
+      {
+       "de": "negocio",
+       "texto": "¡Hola! ¿Qué te apetece?",
+       "opciones": [
+        "Ver la carta",
+        "Lo de siempre"
+       ],
+       "elegida": 0
+      }
+     ],
+     "voz": "Primero: el agente enseña la carta, y toma el pedido.",
+     "cap": "Enseña la carta y toma el *pedido*."
+    },
+    {
+     "tipo": "chat",
+     "paso": 2,
+     "nombre": "Pizzería",
+     "sub": "pedidos por WhatsApp",
+     "mensajes": [
+      {
+       "de": "cliente",
+       "texto": "2 barbacoa y una margarita"
+      },
+      {
+       "de": "negocio",
+       "texto": "Apuntado. Lo tienes listo a las 21:15. ¿Te va bien?",
+       "opciones": [
+        "Perfecto",
+        "Más tarde"
+       ],
+       "elegida": 0
+      }
+     ],
+     "voz": "Segundo: confirma la hora de recogida, y el total.",
+     "cap": "Confirma la *hora* de recogida."
+    },
+    {
+     "tipo": "agenda",
+     "paso": 3,
+     "titulo": "Pedidos · domingo",
+     "filas": [
+      {
+       "hora": "21:00",
+       "texto": "1 cuatro quesos · Marcos"
+      },
+      {
+       "hora": "21:15",
+       "texto": "2 barbacoa + 1 margarita · Lucía",
+       "nueva": true
+      },
+      {
+       "hora": "21:30",
+       "texto": "1 vegetal · Rubén"
+      }
+     ],
+     "voz": "Y tercero: el pedido te llega ordenado a cocina.",
+     "cap": "Te llega *ordenado* a cocina."
+    },
+    {
+     "tipo": "persona",
+     "set": "cocina",
+     "persona": "cocinera",
+     "cara": "happy",
+     "voz": "Hacer pizzas sabes. Lo difícil es contestar con harina hasta los codos.",
+     "cap": "Hacer pizzas sabes. Lo difícil es contestar con *harina* hasta los codos.",
+     "saluda": true
+    },
+    {
+     "tipo": "cta",
+     "palabra": "PEDIDO",
+     "respuesta": "¡Hola! Te enseño cómo quedaría\nel agente de pedidos en tu\nlocal.",
+     "voz": "¿Tienes pizzería o comida para llevar? Comenta PEDIDO, y te enseño cómo quedaría.",
+     "cap": "Comenta *PEDIDO* y te enseño cómo quedaría."
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "fecha": "2026-12-20T21:04",
+   "palabra": "QR",
+   "texto": "3 sitios donde un QR te trae clientes (y no solo «adornar») 📱\n\n🧾 En el ticket: para pedir la reseña o la próxima cita.\n🪑 En la mesa o el mostrador: abre tu WhatsApp con el mensaje escrito.\n🚪 En el escaparate: para quien pasa cuando está cerrado.\n\nUn QR solo sirve si detrás hay algo que responde.\n\nComenta QR y te digo cuál pondría en tu negocio 👇",
+   "hashtags": "#codigoqr #negociolocal #comerciolocal #marketinglocal #whatsappbusiness #pymes",
+   "portada": {
+    "eyebrow": "QR",
+    "titulo": "3 sitios donde un *QR* trae clientes",
+    "icono": "arrow"
+   },
+   "escenas": [
+    {
+     "tipo": "titular",
+     "eyebrow": "Ideas para tu negocio",
+     "texto": "3 sitios donde un QR te trae *clientes*.",
+     "voz": "Tres sitios donde un QR te trae clientes. Y no solo adorna."
+    },
+    {
+     "tipo": "tarjetas",
+     "eyebrow": "Dónde ponerlo",
+     "titulo": "Y qué tiene que *pasar* al escanearlo",
+     "items": [
+      {
+       "icono": "doc",
+       "titulo": "En el ticket",
+       "texto": "Para la reseña o la próxima cita."
+      },
+      {
+       "icono": "chat",
+       "titulo": "En el mostrador",
+       "texto": "Abre tu WhatsApp con el mensaje escrito."
+      },
+      {
+       "icono": "clock",
+       "titulo": "En el escaparate",
+       "texto": "Para quien pasa cuando está cerrado."
+      }
+     ],
+     "voz": "En el ticket, en el mostrador, y en el escaparate, para quien pasa cuando está cerrado.",
+     "cap": "Ticket, mostrador y *escaparate*."
+    },
+    {
+     "tipo": "titular",
+     "eyebrow": "Lo importante",
+     "texto": "Un QR solo sirve si detrás hay algo que *responde*.",
+     "tam": 86,
+     "voz": "Pero un QR solo sirve si detrás hay algo que responde."
+    },
+    {
+     "tipo": "cta",
+     "palabra": "QR",
+     "respuesta": "¡Hola! Te digo qué QR pondría\nen tu negocio y qué haría\nal escanearlo.",
+     "voz": "Comenta QR, y te digo cuál pondría en tu negocio.",
+     "cap": "Comenta *QR* y te digo cuál pondría."
+    }
+   ]
+  }
+ ],
+ "carruseles": [
+  {
+   "id": "c01",
+   "fecha": "2026-12-14T17:34",
+   "texto": "Qué es un CRM y por qué un negocio pequeño también lo necesita (en 6 diapositivas).\n\nSin tecnicismos: para que sepas quién tiene que volver, a quién avisar y qué le hiciste la última vez.\n\nGuárdalo y comenta AGENDA si quieres ver cómo quedaría el tuyo 👇",
+   "hashtags": "#crm #pymes #negociolocal #autonomos #automatizacion #asturias",
+   "slides": [
+    {
+     "tipo": "portada",
+     "eyebrow": "Explicado fácil",
+     "titulo": "¿Qué es un *CRM*? Y por qué tú también lo necesitas",
+     "texto": "Aunque tengas un negocio pequeño. Sobre todo si lo tienes.",
+     "iconos": [
+      "users",
+      "cal",
+      "clock",
+      "check"
+     ]
+    },
+    {
+     "tipo": "punto",
+     "num": "01",
+     "etiqueta": "Qué es",
+     "titulo": "La *ficha* de cada cliente, en un solo sitio.",
+     "texto": "Quién es, cuándo vino, qué le hiciste y cuándo le toca volver. Sin libretas ni Excel.",
+     "icono": "users"
+    },
+    {
+     "tipo": "punto",
+     "num": "02",
+     "etiqueta": "Para qué",
+     "titulo": "Para que *vuelvan* sin que tengas que acordarte.",
+     "texto": "Revisiones, citas, renovaciones: el aviso sale solo cuando toca.",
+     "icono": "clock"
+    },
+    {
+     "tipo": "punto",
+     "num": "03",
+     "etiqueta": "Para qué",
+     "titulo": "Para ver de un *vistazo* qué está pendiente.",
+     "texto": "Quién no ha confirmado, quién debe algo, a quién hay que llamar hoy.",
+     "icono": "check"
+    },
+    {
+     "tipo": "lista",
+     "eyebrow": "Te lo digo claro",
+     "titulo": "No necesitas uno *complicado*",
+     "items": [
+      "Que lo entiendas en cinco minutos",
+      "Que funcione desde el móvil",
+      "Que mande los avisos por WhatsApp",
+      "Que se adapte a cómo trabajas tú"
+     ],
+     "marca": "check"
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Comenta *AGENDA* y te enseño uno",
+     "texto": "Te mando por DM cómo quedaría el CRM en tu negocio, con tus servicios.",
+     "boton": "Comenta AGENDA"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "fecha": "2026-12-16T17:34",
+   "texto": "5 mensajes que tu negocio debería mandar solo (y que hoy, seguramente, mandas tú… o no mandas).\n\nGuárdalo y comenta AGENTE si quieres que se manden solos 👇",
+   "hashtags": "#whatsappbusiness #automatizacion #atencionalcliente #negociolocal #inteligenciaartificial #pymes",
+   "slides": [
+    {
+     "tipo": "portada",
+     "eyebrow": "Guárdalo",
+     "titulo": "5 mensajes que tu negocio debería mandar *solo*",
+     "texto": "Hoy los mandas tú. O no los manda nadie.",
+     "iconos": [
+      "chat",
+      "cal",
+      "check",
+      "spark"
+     ]
+    },
+    {
+     "tipo": "punto",
+     "num": "01",
+     "etiqueta": "Mensaje",
+     "titulo": "«Te esperamos *mañana*».",
+     "texto": "El recordatorio de cita el día antes. El que más ausencias evita.",
+     "icono": "cal"
+    },
+    {
+     "tipo": "punto",
+     "num": "02",
+     "etiqueta": "Mensaje",
+     "titulo": "«Gracias por *venir*».",
+     "texto": "Unas horas después de la visita, con el enlace para dejar una reseña.",
+     "icono": "check"
+    },
+    {
+     "tipo": "punto",
+     "num": "03",
+     "etiqueta": "Mensaje",
+     "titulo": "«Hace tiempo que no te *vemos*».",
+     "texto": "Cuando un cliente habitual lleva semanas sin aparecer.",
+     "icono": "clock"
+    },
+    {
+     "tipo": "punto",
+     "num": "04",
+     "etiqueta": "Mensaje",
+     "titulo": "«Te hemos *contestado*».",
+     "texto": "La respuesta al momento a quien escribe fuera de horario.",
+     "icono": "chat"
+    },
+    {
+     "tipo": "punto",
+     "num": "05",
+     "etiqueta": "Mensaje",
+     "titulo": "«Ya ha *llegado*».",
+     "texto": "Pedido listo, cita disponible o novedad que pidió.",
+     "icono": "spark"
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Comenta *AGENTE* y se mandan solos",
+     "texto": "Te enseño por DM cómo quedarían con tu horario y tus servicios.",
+     "boton": "Comenta AGENTE"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "fecha": "2026-12-18T17:34",
+   "texto": "El asistente jurídico, sin humo: lo que hace, lo que no hace y cómo se usa en un despacho.\n\n¿Eres abogado? Comenta ESCRITO y te dejo probarlo 3 días gratis 👇",
+   "hashtags": "#abogados #despacho #legaltech #derecho #inteligenciaartificial",
+   "slides": [
+    {
+     "tipo": "portada",
+     "eyebrow": "Para despachos",
+     "titulo": "Asistente jurídico: lo que hace y lo que *no*",
+     "texto": "Sin humo. Para que decidas si te sirve.",
+     "iconos": [
+      "shield",
+      "doc",
+      "clock",
+      "check"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "eyebrow": "Lo que hace",
+     "titulo": "Te ahorra el *primer borrador*",
+     "items": [
+      "Lee la demanda que subes",
+      "Prepara el borrador de contestación",
+      "Te señala puntos a revisar",
+      "Te deja el documento editable"
+     ],
+     "marca": "check"
+    },
+    {
+     "tipo": "lista",
+     "eyebrow": "Lo que no hace",
+     "titulo": "No firma *por ti*",
+     "items": [
+      "No sustituye tu criterio",
+      "No presenta nada sin ti",
+      "Las citas y la jurisprudencia las revisas tú"
+     ],
+     "marca": "x"
+    },
+    {
+     "tipo": "linea",
+     "eyebrow": "Un viernes cualquiera",
+     "titulo": "De la demanda al *borrador*",
+     "buena": true,
+     "filas": [
+      [
+       "16:00",
+       "Llega la demanda"
+      ],
+      [
+       "16:05",
+       "La subes al asistente"
+      ],
+      [
+       "16:15",
+       "Borrador de contestación"
+      ],
+      [
+       "17:00",
+       "Revisado y listo"
+      ]
+     ]
+    },
+    {
+     "tipo": "punto",
+     "num": "3",
+     "etiqueta": "Días",
+     "titulo": "Pruébalo *gratis* antes de decidir.",
+     "texto": "Con tus propios casos. Si no te sirve, no pasa nada.",
+     "icono": "clock"
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Comenta *ESCRITO*",
+     "texto": "Te mando el acceso para probarlo 3 días gratis.",
+     "boton": "Comenta ESCRITO"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "fecha": "2026-12-20T17:34",
+   "texto": "Cómo pedir reseñas en Google sin ser pesado (y sin que se te olvide).\n\nGuárdalo y comenta GOOGLE si quieres que se pidan solas 👇",
+   "hashtags": "#googlemaps #resenas #negociolocal #marketinglocal #pymes #asturias",
+   "slides": [
+    {
+     "tipo": "portada",
+     "eyebrow": "Reseñas en Google",
+     "titulo": "Cómo pedir reseñas sin ser *pesado*",
+     "texto": "Y sin que dependa de que te acuerdes.",
+     "iconos": [
+      "q",
+      "chat",
+      "check",
+      "clock"
+     ]
+    },
+    {
+     "tipo": "punto",
+     "num": "01",
+     "etiqueta": "Cuándo",
+     "titulo": "Justo *después* de la visita.",
+     "texto": "Unas horas después, cuando el cliente aún se acuerda de lo bien que salió.",
+     "icono": "clock"
+    },
+    {
+     "tipo": "punto",
+     "num": "02",
+     "etiqueta": "Cómo",
+     "titulo": "Con un *enlace* directo.",
+     "texto": "Si tiene que buscarte en Google, no la deja. Un toque y listo.",
+     "icono": "arrow"
+    },
+    {
+     "tipo": "punto",
+     "num": "03",
+     "etiqueta": "Cuántas veces",
+     "titulo": "Una vez. *Solo una*.",
+     "texto": "Un mensaje amable. Sin recordatorios insistentes.",
+     "icono": "chat"
+    },
+    {
+     "tipo": "lista",
+     "eyebrow": "Nunca",
+     "titulo": "Lo que *no* hay que hacer",
+     "items": [
+      "Comprar reseñas",
+      "Ofrecer descuentos a cambio",
+      "Pedirlas solo a los amigos"
+     ],
+     "marca": "x"
+    },
+    {
+     "tipo": "punto",
+     "num": "04",
+     "etiqueta": "Y después",
+     "titulo": "*Responde* a todas.",
+     "texto": "A las buenas y a las malas. Google lo tiene en cuenta y los clientes también.",
+     "icono": "check"
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Comenta *GOOGLE*",
+     "texto": "Te enseño por DM cómo se pedirían solas en tu negocio.",
+     "boton": "Comenta GOOGLE"
+    }
+   ]
+  }
+ ]
+}
