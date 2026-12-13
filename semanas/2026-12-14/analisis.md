@@ -22,4 +22,4 @@ Sin comentarios todavía, así que se mide por visualizaciones: **CRM y citas (A
 2. El reel de las 21:04 rinde más que el de las 13:04 (57 y 39 frente a 10), aunque el de abogados es además un nicho más pequeño.
 3. AGENDA (recordatorios y citas) es el tema con más alcance: esta semana lleva 3 reels y un carrusel.
 4. Los carruseles casi no se distribuyen todavía: se mantienen 4, más útiles y «guardables» (listas, guías).
-5. Cero comentarios: la cuenta aún no tiene audiencia; conviene que Brando mueva los reels en historias para darles el primer empujón.
+5. Cero comentarios: la cuenta aún no tiene audiencia. Las historias se dejan para cuando haya seguidores; de momento, el empuje tiene que venir de los propios reels (ganchos fuertes en los 3 primeros segundos).
