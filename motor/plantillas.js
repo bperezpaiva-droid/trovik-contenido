@@ -94,9 +94,10 @@ const T={
 };
 const SIN_ZOOM=new Set(['persona','titular','sector','tarjetas','cta','logo','comparar']);
 const SIN_CAP=new Set(['titular','tarjetas','logo','sector']);
-function drawScene(s,u,d,t,i,n){bg(t,i);const e=oC(P(u,0,.35));x.save();x.globalAlpha=e;x.translate(0,(1-e)*70);
+const SAFE=.86,SAFE_Y=880;
+function drawScene(s,u,d,t,i,n){bg(t,i);x.save();x.translate(540,SAFE_Y);x.scale(SAFE,SAFE);x.translate(-540,-SAFE_Y);const e=oC(P(u,0,.35));x.save();x.globalAlpha=e;x.translate(0,(1-e)*70);
   const f=T[s.tipo]||T.titular;const z=!SIN_ZOOM.has(s.tipo);
   const dib=()=>{if(s.paso)stepNum(s.paso,140,580,u);f(s,u,d,t);};
   if(z){x.translate(0,110);scaleAt(540,640,1.1,dib);}else dib();x.restore();
-  if(s.cap&&!SIN_CAP.has(s.tipo))caption(s.cap,u,d,s.tipo==='cta'?380:330);
+  if(s.cap&&!SIN_CAP.has(s.tipo))caption(s.cap,u,d,s.tipo==='cta'?380:330);x.restore();
   const ex=P(u,d-.15,d);if(ex>0&&i<n-1){x.fillStyle=rgba(C.bg,ex*.9);x.fillRect(0,0,W,H);}}
